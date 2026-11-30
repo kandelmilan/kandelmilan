@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://newportfolio-chi-seven.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-View%20my%20work-6CB8FF?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://www.kandelmilan.com.np/"><img src="https://img.shields.io/badge/Portfolio-View%20my%20work-6CB8FF?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://linkedin.com/in/kandelmilan"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:kandelr950p@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
