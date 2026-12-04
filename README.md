@@ -79,7 +79,7 @@ Production Flutter app built around user content, engagement and service-based w
 
 <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" /> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" /> <img src="https://img.shields.io/badge/GetX-8A2BE2?style=flat-square" /> <img src="https://img.shields.io/badge/REST%20API-009688?style=flat-square" />
 
-🔒 Client project · [**Read the case study →**](https://newportfolio-chi-seven.vercel.app/#projects)
+🔒 Client project · [**Read the case study →**](https://kandelmilan.com.np/#projects)
 
 </td>
 <td width="50%" valign="top">
@@ -106,14 +106,14 @@ Daily progress reports, equipment, inventory and approvals for remote sites, wit
 
 </details>
 
-🔒 Client project · [**Read the case study →**](https://newportfolio-chi-seven.vercel.app/#projects)
+🔒 Client project · [**Read the case study →**](https://kandelmilan.com.np/#projects)
 
 </td>
 </tr>
 </table>
 
 <p align="center">
-  <a href="https://newportfolio-chi-seven.vercel.app/">
+  <a href="https://kandelmilan.com.np/">
     <img src="https://newportfolio-chi-seven.vercel.app/assets/og.png" width="720" alt="Milan Kandel — portfolio" />
   </a>
   <br/>
